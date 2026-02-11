@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Vibrante Moda</title>
+    <style>
+        /* Estilos generales */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7c8d9; /* Fondo rosa claro */
+        }
+
+        h1, h2 {
+            color: #6a4c9c;
+            text-align: center;
+        }
+
+        /* Barra de navegación */
+        nav {
+            background-color: #f67d9a;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sección de productos */
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .producto {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .producto img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .producto h3 {
+            color: #6a4c9c;
+        }
+
+        .producto p {
+            color: #888;
+            font-size: 14px;
+        }
+
+        .producto .precio {
+            color: #f67d9a;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .producto button {
+            background-color: #f67d9a;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .producto button:hover {
+            background-color: #6a4c9c;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #6a4c9c;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Novedades</a>
+        <a href="#">Colección</a>
+        <a href="#">Ofertas</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <!-- Título -->
+    <header>
+        <h1>Vibrante Moda</h1>
+        <h2>¡Ropa para todos los estilos!</h2>
+    </header>
+
+    <!-- Sección de productos -->
+    <section class="productos">
+        <div class="producto">
+            <img src="https://via.placeholder.com/300x300/ff80b3/ffffff?text=Producto+1" alt="Producto 1">
+            <h3>Vestido Floral</h3>
+            <p>Un vestido fresco para las tardes de verano.</p>
+            <p class="precio">$45.99</p>
+            <button>Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://via.placeholder.com/300x300/ff80b3/ffffff?text=Producto+2" alt="Producto 2">
+            <h3>Chaqueta Casual</h3>
+            <p>Ideal para climas frescos y estilos relajados.</p>
+            <p class="precio">$69.99</p>
+            <button>Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://via.placeholder.com/300x300/ff80b3/ffffff?text=Producto+3" alt="Producto 3">
+            <h3>Jeans Básicos</h3>
+            <p>Comodidad y estilo, ¡todo en uno!</p>
+            <p class="precio">$39.99</p>
+            <button>Comprar</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Vibrante Moda. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
